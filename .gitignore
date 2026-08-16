@@ -1,0 +1,28 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# ---- 虚拟环境 ----
+.venv/
+venv/
+
+# ---- IDE (PyCharm) ----
+.idea/
+
+# ---- 日志 ----
+logs/
+mysql_qa/db/logs/
+*.log
+
+# ---- 本地模型权重（体积大，从网上下载，不入库） ----
+rag_qa/models/
+
+# ---- Docker 运行时数据（Milvus / MinIO / Redis） ----
+volumes/
+
+# ---- 本地配置（含密钥），模板见 config.example.ini ----
+config.ini

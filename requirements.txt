@@ -1,0 +1,80 @@
+# =============================================================
+# edu_rag 环境依赖
+# Python 版本：3.10.18
+#
+# 安装步骤：
+#   1. conda create -n edu_rag python==3.10.18
+#   2. conda activate edu_rag
+#   3. pip install -r requirements.txt
+# =============================================================
+
+# ---------- 基础工具 ----------
+requests==2.32.5
+
+chardet>=3.0.2,<6
+charset_normalizer>=2,<4
+urllib3>=1.21.1,<3
+
+numexpr==2.11.0
+addict==2.4.0
+simplejson==3.19.2
+sortedcontainers==2.4.0
+markdown==3.6
+numpy==1.26.4
+
+# ---------- LangChain 生态 ----------
+langchain-core==1.2.16
+langchain_community==0.4.1
+langchain-ollama==1.0.1
+langchain_unstructured==1.0.1
+langchain_experimental==0.4.1
+langchain_chroma==1.1.0
+langchain-text-splitters==1.1.1
+langgraph==1.0.8
+
+# ---------- LLM / 推理 ----------
+ollama==0.6.0   # 原为 0.4.4，langchain-ollama 1.0.1 要求 >=0.6.0，故提升
+transformers==4.45.0
+sentence-transformers==3.0.1
+FlagEmbedding==1.3.5
+peft==0.18.1
+tiktoken==0.7.0
+sentencepiece==0.2.0
+modelscope==1.23.0
+
+# ---------- 向量数据库 / 检索 ----------
+chromadb==1.3.5
+faiss-cpu
+pymilvus==2.5.4
+milvus-model==0.2.5
+rank_bm25==0.2.2
+setuptools==78.1.1
+
+# ---------- 数据库 / 缓存 ----------
+redis==5.3.1
+pymysql==1.1.1
+
+# ---------- 文档解析 / OCR ----------
+unstructured==0.11.0
+PyMuPDF==1.23.16
+python-docx==1.1.2
+python-pptx==0.6.23
+opencv-python==4.10.0.84
+pillow==10.4.0
+rapidocr-onnxruntime==1.3.25   # 原为 1.3.8，该版本限制 Pillow<=9.5.0，与 pillow 10.4.0 冲突；1.3.25 已解除该限制
+
+# ---------- NLP / 文本处理 ----------
+nltk==3.9.1
+jieba
+wikipedia==1.4.0
+
+# ---------- 数据处理 ----------
+pandas==2.3.1
+datasets==3.3.1
+
+# ---------- 评估 ----------
+ragas==0.2.6
+
+# ---------- Web 服务 ----------
+fastapi==0.115.12
+starlette==0.46.2
